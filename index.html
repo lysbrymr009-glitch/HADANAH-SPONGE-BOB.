@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>حضانة اسبونج بوب</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#fdfbfb,#ebedee);
+}
+
+header{
+background:linear-gradient(135deg,#ff7a00,#ffb347);
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:40px;
+font-weight:800;
+}
+
+header h2{
+font-size:22px;
+margin-top:10px;
+}
+
+header p{
+margin-top:5px;
+font-size:18px;
+letter-spacing:2px;
+}
+
+.container{
+width:90%;
+max-width:1000px;
+margin:50px auto;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:30px;
+font-size:26px;
+font-weight:800;
+}
+
+form{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+input,select{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border-radius:8px;
+border:1px solid #ddd;
+}
+
+button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+background:#25D366;
+color:white;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#1ebe5d;
+}
+
+.whatsapp-btn{
+display:block;
+margin-top:20px;
+text-align:center;
+background:#25D366;
+color:white;
+padding:14px;
+border-radius:10px;
+text-decoration:none;
+font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>اسبونج بوب</h1>
+<h2>HADANAH SPONGE BOB</h2>
+<p>أفضل رعاية وتعليم لطفلك في بيئة آمنة وممتعة</p>
+</header>
+
+<div class="container">
+
+<div style="text-align:center;margin-bottom:40px">
+
+<h2 style="font-size:28px;font-weight:800">ايه العرض ؟</h2>
+
+<h1 style="margin-top:15px;font-size:40px;font-weight:800;color:#ff7a00">
+اسبونج بوب
+</h1>
+
+<p style="font-size:22px;letter-spacing:2px;margin-top:5px">
+HADANAH SPONGE BOB
+</p>
+
+</div>
+
+<div style="background:white;padding:25px;border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);text-align:center;margin-bottom:40px">
+
+<h3 style="color:#ff7a00;margin-bottom:15px">⚠️ العرض لفترة محدودة فقط</h3>
+
+<p>⭐ العرض يبدأ بعد العيد</p>
+<p>🌞 الفترة الصباحية حتى 1:30 ظهرًا</p>
+<p>🌙 الفترة المسائية حتى 6 مساءً</p>
+
+<p style="margin-top:15px;font-weight:600">
+لو تريد الاستفسار عن العرض أو المكان اضغط على الزر أدناه
+</p>
+
+<a class="whatsapp-btn" href="https://wa.me/201274020726" target="_blank">
+📩 للاستفسار عن العرض أو المكان
+</a>
+
+</div>
+
+<form id="bookingForm">
+<input type="text" id="childName" placeholder="اسم الطفل" required>
+<input type="number" id="childAge" placeholder="سن الطفل" required>
+<input type="text" id="parentName" placeholder="اسم ولي الأمر" required>
+<input type="tel" id="phone" placeholder="رقم الموبايل" required>
+
+<select id="period" required>
+<option value="">اختر الفترة</option>
+<option>صباحية - شهرين 400 جنيه</option>
+<option>مسائية - شهرين 650 جنيه</option>
+</select>
+
+<button type="submit">تأكيد الحجز عبر واتساب</button>
+</form>
+
+</div>
+
+<a style="
+position:fixed;
+bottom:20px;
+left:20px;
+background:#25D366;
+color:white;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+" href="https://wa.me/201274020726" target="_blank">💬</a>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+e.preventDefault();
+
+let childName = document.getElementById("childName").value;
+let childAge = document.getElementById("childAge").value;
+let parentName = document.getElementById("parentName").value;
+let phone = document.getElementById("phone").value;
+let period = document.getElementById("period").value;
+
+let message =
+"طلب حجز جديد:%0A" +
+"اسم الطفل: " + childName + "%0A" +
+"سن الطفل: " + childAge + "%0A" +
+"اسم ولي الأمر: " + parentName + "%0A" +
+"رقم الموبايل: " + phone + "%0A" +
+"الفترة المختارة: " + period;
+
+window.open("https://wa.me/201274020726?text=" + message, "_blank");
+});
+</script>
+
+</body>
+</html>
